@@ -1,1 +1,1 @@
-# muzakere-crm
+Müzakere süreç yönetimi — prototip
