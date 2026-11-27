@@ -138,3 +138,4 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
 }
 @media(max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}.top h1{font-size:17px}}
 a.btn{text-decoration:none}
+@media(max-width:560px){.prof{flex-wrap:wrap;gap:10px}.prof .sp{min-width:55%}}
